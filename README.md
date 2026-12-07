@@ -97,18 +97,6 @@ const ved = {
 
 ---
 
-## 🧩 LeetCode Progress
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Ved_Jadhav">
-  <img src="https://leetcard.jacoblin.cool/Ved_Jadhav?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="80%" />
-</a>
-
-</div>
-
----
-
 ## 🏆 Trophies
 
 <div align="center">
