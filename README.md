@@ -131,7 +131,7 @@ const ved = {
   </tr>
   <tr>
     <td>🧩 <b>LeetCode</b></td>
-    <td><a href="https://leetcode.com/u/vedjadhav_lc/">leetcode.com/u/vedjadhav_lc/</a></td>
+    <td><a href="https://leetcode.com/u/vedjadhav_lc">leetcode.com/u/vedjadhav_lc/</a></td>
   </tr>
 </table>
 
