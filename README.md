@@ -97,26 +97,6 @@ const ved = {
 
 ---
 
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ved-jadhav-10&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ved-jadhav-10&bg_color=0d1117&color=00f7ff&line=7b2ff7&point=ffffff&area=true&area_color=7b2ff7&hide_border=true" alt="Contribution graph" width="100%" />
-
-</div>
-
----
-
 ## 🌐 Let's Connect
 
 <div align="center">
