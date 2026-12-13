@@ -130,7 +130,7 @@ const ved = {
 <a href="https://github.com/ved-jadhav-10">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://leetcode.com/u/Ved_Jadhav">
+<a href="https://leetcode.com/u/vedjadhav_lc">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
 </a>
 
@@ -151,7 +151,7 @@ const ved = {
   </tr>
   <tr>
     <td>🧩 <b>LeetCode</b></td>
-    <td><a href="https://leetcode.com/u/Ved_Jadhav">leetcode.com/u/Ved_Jadhav</a></td>
+    <td><a href="https://leetcode.com/u/vedjadhav_lc/">leetcode.com/u/vedjadhav_lc/</a></td>
   </tr>
 </table>
 
